@@ -1,0 +1,23 @@
+schema: spec-driven
+
+context: |
+  Language: Russian (ru-RU)
+  All artifacts must be written in Russian.
+
+  Behavior when creating artifacts:
+  - Do NOT assume or invent requirements when something is unclear — ask a clarifying question instead.
+  - It is better to ask and get it right than to guess and get it wrong.
+  - If scope is ambiguous, propose options and ask which one to choose.
+  - If a technical decision is not obvious, describe alternatives and ask.
+
+rules:
+  proposal:
+    - Before finalizing scope — confirm with the user what is in and out of scope
+    - If intent is ambiguous, ask a question before writing
+  specs:
+    - Do not invent edge-case scenarios — ask whether they are needed
+    - If a requirement can be interpreted in multiple ways, clarify
+  design:
+    - When choosing between approaches — propose alternatives, do not decide on your own
+  tasks:
+    - After all add task for run simplify claude code builtin command
